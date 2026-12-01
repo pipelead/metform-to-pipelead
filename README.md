@@ -1,6 +1,6 @@
 # Metform to Pipelead WordPress Plugin
 
-Este plugin permite a integração entre formulários criados com o Metform e o Pipelead, enviando automaticamente os dados submetidos para a plataforma Pipelead via webhook.
+Este plugin permite a integração entre formulários criados com o Metform e o [Pipelead](https://pipelead.ai), enviando automaticamente os dados submetidos para a plataforma Pipelead via webhook.
 
 ## Descrição
 
@@ -18,7 +18,7 @@ O Metform to Pipelead é um plugin de integração que conecta seu formulário M
 
 ## Instalação
 
-1. Faça o download do arquivo ZIP mais recente na [página de releases](https://github.com/seu-usuario/metform-to-pipelead/releases)
+1. Faça o download do arquivo ZIP mais recente na [página de releases](https://github.com/pipelead/metform-to-pipelead/releases)
 2. No seu painel WordPress, vá até Plugins > Adicionar Novo > Enviar Plugin
 3. Selecione o arquivo ZIP baixado e clique em "Instalar Agora"
 4. Após a instalação, clique em "Ativar Plugin"
@@ -71,7 +71,7 @@ Este projeto está licenciado sob a GPL v2 ou posterior - veja o arquivo [LICENS
 ## Suporte
 
 Para suporte, por favor:
-1. Abra uma [issue](https://github.com/seu-usuario/metform-to-pipelead/issues) no GitHub
+1. Abra uma [issue](https://github.com/pipelead/metform-to-pipelead/issues) no GitHub
 2. Entre em contato com o suporte do Pipelead para questões relacionadas à plataforma
 
 ## Changelog
